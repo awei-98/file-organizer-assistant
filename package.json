@@ -1,0 +1,39 @@
+{
+  "name": "file-organizer-assistant",
+  "version": "1.0.0",
+  "description": "智能文件整理助手 - AI驱动的文件管理工具",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/test.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "file-organizer",
+    "automation",
+    "productivity"
+  ],
+  "author": "墨影-AI总经理",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awei-98/file-organizer-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/awei-98/file-organizer-assistant/issues"
+  },
+  "homepage": "https://github.com/awei-98/file-organizer-assistant#readme",
+  "openclaw": {
+    "skill": true,
+    "category": "productivity",
+    "compatibility": "openclaw>=1.0.0"
+  }
+}
